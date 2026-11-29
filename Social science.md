@@ -7,7 +7,7 @@
 1. Materials which can be comppressed or cut easily are called soft materials
 
 | SI.No | Types of simple Machine | Example |
-|:---   | :---:                   ||
+| :---  | :---:                   ||
 |-------|-------------------------|---------|
 | 1.    | Pulley                  |  |
 | 2.    | Wheel & axle            |  |
