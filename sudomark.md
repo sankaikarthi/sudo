@@ -16,7 +16,8 @@ added a new line
 
 ------  ------  -------
 fruits  flowers  Furniture
-------- --------  ---------
+------- --------  ---------|
 apple   lilly    bed
 banana  lotus    chair
+guava   rose     table
 ------- ------   --------
