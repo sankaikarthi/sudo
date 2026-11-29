@@ -16,3 +16,10 @@
 | 5.    | Level                   |  |
 | 6.    | Screw                   |  |
 
+> A **lever** is used to *multiply* the force we give on an object.
+
+```markdown
+A Wedge is a tool with a sharp edge which can be used to split materials.
+It is used to break wooden logs into two `npw windmill` pieces.
+
+### Wheel and Axle
