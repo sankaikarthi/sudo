@@ -13,3 +13,10 @@ To login into Facebook, "click_submit_.
 - right alignment
 
 added a new line
+
+------  ------  -------
+fruits  flowers  Furniture
+------- --------  ---------
+apple   lilly    bed
+banana  lotus    chair
+------- ------   --------
