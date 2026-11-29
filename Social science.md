@@ -8,7 +8,6 @@
 
 | SI.No | Types of simple Machine | Example |
 |-------|-------------------------|---------|
-| :--- :| :---:                   | ---:   |
 | 1.    | Pulley                  |  |
 | 2.    | Wheel & axle            |  |
 | 3.    | Wedge                   |  |
