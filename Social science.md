@@ -5,5 +5,10 @@
 3. sun,candle, torch, pen
 ### Fill in the blanks
 1. Materials which can be comppressed or cut easily are called soft materials
+
 |SI.No | Types of simple Machine | Example|
+|------|-------------------------|--------|
+|------|-------------------------|--------|
+|------|-------------------------|--------|
+|------|-------------------------|--------|
 |------|-------------------------|--------|
