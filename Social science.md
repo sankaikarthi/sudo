@@ -21,3 +21,4 @@
 A Wedge is a tool with a sharp edge which can be used to split materials.
 It is used to break wooden logs into two `npw windmill` pieces.
 
+### Wheel and Axle
