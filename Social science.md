@@ -25,4 +25,5 @@ It is used to break wooden logs into two `npw windmill` pieces.
 ### Wheel and Axle
 ### More to Know
 
-[pompei](https://github.com/sankaikarthi/sudo.git)
+[pompei](www.google.com)
+
